@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms somnia_risk_engine_ai_reentrancy_blocked
+#print axioms somnia_risk_engine_ai_underpaid_rejected
+#print axioms somnia_risk_engine_ai_zero_owner_rejected
+#print axioms somnia_risk_engine_ai_mint_preserves_cap
+#print axioms somnia_risk_engine_ai_mint_conserves_supply_diff
+end LeanVerify
